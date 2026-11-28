@@ -1,0 +1,40 @@
+﻿Clean-environment re-run, 25-26 November 2026: archive unzipped into an empty folder, new virtual environment (Python 3.13.7) from requirements.txt, run_all.py S01 S31 (S15 skipped), input files of 07_Data.
+
+S01_site_data.py  exit 0  15 s
+S02_physics.py  exit 0  56 s
+S03_closure_fit.py  exit 0  46 s
+S04_diagnostics.py  exit 0  23 s
+S05_bootstrap.py {'SPLIT': 'fwd'} exit 0  456 s
+S05_bootstrap.py {'SPLIT': 'rev'} exit 0  505 s
+S06_validation.py  exit 0  24 s
+S07_ablation.py  exit 0  52 s
+S08_predictive.py  exit 0  24 s
+S09_predictive_oof.py  exit 0  52 s
+S10_baselines.py  exit 0  12 s
+S11_companion_sensitivity.py  exit 0  16 s
+S12_national.py  exit 0  1217 s
+S13_national_analysis.py  exit 0  2 s
+S14_transfer_cv.py  exit 0  91 s
+S16_nist_external.py  exit 0  26 s
+S17_nist_envelope.py  exit 0  14 s
+S18_sobol.py  exit 0  1127 s
+S19_checks.py  exit 0  2 s
+S20_datasheet.py  exit 0  2 s
+S21_constants_versions.py  exit 0  2 s
+S22_damage_constants.py  exit 0  2 s
+S23_gap_rainflow.py  exit 0  3 s
+S24_resolution_damage.py  exit 0  22 s
+S25_inertia_envelope.py  exit 0  118 s
+S26_fig_framework.py  exit 0  3 s
+S27_fig_site.py  exit 0  9 s
+S28_fig_validation.py  exit 0  6 s
+S29_fig_national.py  exit 0  7 s
+S30_fig_transfer.py  exit 0  2 s
+S31_fig_resolution.py  exit 0  4 s
+
+(1) data and result files: 30/30 match (428 of the 458 listed files are not in this copy)
+(2) registered scripts: 29/29 match the lock of 2026-11-25T15:09:42+00:00
+(3) numbered scripts against the registered originals: 28 compared, 0 differences other than paths, names and imports
+(4) data window: code 2026-10-09 16:00, registered 2026-10-09 16:00, Year 2 in results 403.667 d, consistent
+(5) re-run: 16280/16280 numbers identical
+PASS

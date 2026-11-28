@@ -1,0 +1,32 @@
+﻿script (run order),original name (registration),content
+S01_site_data.py,01_site_data.py,"5-min site table, ERA5 forcing, cloud regimes, quantile maps"
+S02_physics.py,02_physics.py,"calibration of Eq. (2), hourly-driven and clear-sky temperatures"
+S03_closure_fit.py,03_closure_fit.py,"shock catalogue, GPD marks, point process, residual, envelopes"
+S04_diagnostics.py,04_diagnostics.py,variance decomposition and bounds on hourly predictability
+S05_bootstrap.py,06_bootstrap.py,200 block-bootstrap refits (also with SPLIT=rev)
+S06_validation.py,05_validation.py,"both temporal splits, 100 members"
+S07_ablation.py,05b_ablation.py,component controls
+S08_predictive.py,05c_predictive.py,"error model of the first kind, estimator comparison, data periods"
+S09_predictive_oof.py,05f_predictive_oof.py,cross-fitted error model and predictive intervals
+S10_baselines.py,05g_baselines.py,"resolution baseline E0-E4, humidity reference, damage-law grid"
+S11_companion_sensitivity.py,05k_companion_sensitivity.py,reverse split with Year 2 companion constants
+S12_national.py,07_national.py,694 cells x 5 years x 50 members
+S13_national_analysis.py,09_national_analysis.py,national indicators
+S14_transfer_cv.py,05d_transfer_cv.py,leave-one-climate-state-out tests
+S15_nist_download.py,17a_nist_download.py,download of the external-site data (not run by default; data included)
+S16_nist_external.py,17b_nist_external.py,"external site test (NIST roof, 2016)"
+S17_nist_envelope.py,12h_nist_envelope.py,envelopes at the external site
+S18_sobol.py,08_sobol.py,grouped Sobol indices
+S19_checks.py,12a_checks.py,auxiliary checks
+S20_datasheet.py,12b_datasheet.py,check against the module datasheet
+S21_constants_versions.py,12c_repro.py,constants and package versions
+S22_damage_constants.py,12d_checks2.py,"damage-constant sensitivity, physical checks"
+S23_gap_rainflow.py,12e_gap_rainflow.py,rainflow across gaps
+S24_resolution_damage.py,12f_resolution_damage.py,"resolution-damage curve, damage-weighted distance, Hawkes against Poisson"
+S25_inertia_envelope.py,12g_inertia_envelope.py,heat capacity and envelope sensitivity
+S26_fig_framework.py,10a_fig_framework.py,workflow figure
+S27_fig_site.py,10b_fig_site.py,site figures
+S28_fig_validation.py,10c_fig_validation.py,validation figures
+S29_fig_national.py,10d_fig_national.py,national figures
+S30_fig_transfer.py,10e_fig_transfer.py,calibration and transfer figure
+S31_fig_resolution.py,22_fig_resolution.py,resolution-damage figure and graphical abstract

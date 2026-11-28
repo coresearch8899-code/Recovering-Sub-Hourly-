@@ -1,0 +1,15 @@
+numpy==2.3.3
+scipy==1.16.2
+pandas==2.3.2
+numba==0.62.1
+pvlib==0.16.1
+xarray==2026.9.0
+statsmodels==0.14.5
+scikit-learn==1.7.2
+SALib==1.5.1
+rainflow==3.2.0
+joblib==1.5.2
+matplotlib==3.10.7
+cartopy==0.26.0
+netCDF4==1.7.5
+requests==2.34.2
